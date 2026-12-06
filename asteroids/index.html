@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Destructible asteroids | Black Glass Intercept</title>
+<style>
+body{margin:0;background:#101319;color:#e9e8e5;font:1rem/1.55 system-ui,sans-serif}
+main{width:min(1080px,calc(100% - 2rem));margin:3rem auto 5rem}
+img{display:block;width:100%;border-radius:.4rem;background:#08090b}a{color:#a7d0e8}
+figure{margin:1rem 0}figcaption{margin-top:.6rem}
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.refs img{aspect-ratio:1.4;object-fit:contain}
+</style>
+<main>
+<h1>Destructible asteroids</h1>
+<h2>Concept art</h2>
+<figure><a href="asteroid-destruction-concepts.png"><img src="asteroid-destruction-concepts.png" alt="Four before-and-after asteroid concepts, from a shattered small rock to a large rubble pile that sheds one section"></a>
+<figcaption>From top to bottom, a 4 m rock shatters, a 25 m rock sheds a shoulder, a 120 m body loses a slab, and a 450 m body sheds one section. The shuttle gives a sense of scale.</figcaption></figure>
+<h2>Godot geometry prototype</h2>
+<figure><a href="asteroid-prototype.png"><img loading="lazy" src="asteroid-prototype.png" alt="Generated intact and fractured collision meshes across four asteroid diameters"></a>
+<figcaption>Each row is displayed at a comparable size. The left column shows the intact mesh. The right column shows capped fragments and exposed stone.</figcaption></figure>
+<ol>
+<li>Draw diameters from a truncated power law so small rocks outnumber large bodies. Seed each asteroid with the world seed and its stable ID.</li>
+<li>Carve a convex hull with noise-offset planes distributed around a sphere. Seeded proportions make some bodies long and others squat.</li>
+<li>Cut a cap at the impact using a depth that decreases relative to radius as diameter grows. Split the detached cap into a small, bounded number of chunks and assign exposed-face shading. Reuse the same geometry for convex collision.</li>
+</ol>
+<p>The prototype uses convex shapes and planar breaks. The art explores craters, connected rubble piles, layered chips and dust for a later gameplay pass.</p>
+<h2>Image references</h2>
+<div class="refs">
+<figure><a href="bennu.jpg"><img loading="lazy" src="bennu.jpg" alt="OSIRIS-REx mosaic of the boulder-covered asteroid Bennu"></a><figcaption>Loose boulders and a squat rubble-pile silhouette. <a href="https://science.nasa.gov/resource/bennu-mosaic/">Bennu mosaic</a><br>NASA/Goddard/University of Arizona</figcaption></figure>
+<figure><a href="eros.jpg"><img loading="lazy" src="eros.jpg" alt="NASA visualization of the elongated and cratered asteroid Eros"></a><figcaption>An elongated body and large craters. <a href="https://science.nasa.gov/svs/portrait-of-an-asteroid/">Eros topography</a><br>NASA Scientific Visualization Studio</figcaption></figure>
+<figure><a href="dimorphos.jpg"><img loading="lazy" src="dimorphos.jpg" alt="Hubble image of a debris tail and detached boulders near Dimorphos"></a><figcaption>A fine tail and isolated larger ejecta. <a href="https://science.nasa.gov/asset/hubble/hubble-photographs-boulders-flung-off-asteroid-dimorphos/">Dimorphos after DART</a><br>NASA, ESA, David Jewitt (UCLA). Image processing by Alyssa Pagan (STScI).</figcaption></figure>
+</div>
+</main>
+</html>
