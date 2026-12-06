@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 660" role="img" aria-labelledby="title desc">
+<title id="title">Shuttle V2 deck arrangement</title>
+<desc id="desc">A longitudinal section and a main deck plan show one full deck, two short access landings, four gunner spheres, and one common ladder passing through the deck.</desc>
+<defs>
+  <style>
+    text{font-family:system-ui,sans-serif;fill:#e6eadc;font-size:17px}
+    .heading{font-weight:650;letter-spacing:.07em;fill:#b3c49b}
+    .sub{font-size:14px;fill:#bcc5b5}
+    .hull{fill:#252c24;stroke:#788771;stroke-width:3;stroke-linejoin:round}
+    .deck{fill:none;stroke:#a6af90;stroke-width:5}
+    .pod{fill:#526e65;fill-opacity:.48;stroke:#aac7bc;stroke-width:2.5}
+    .access{fill:none;stroke:#e4b778;stroke-width:2}
+    .guide{fill:none;stroke:#b0c1a5;stroke-width:1.4}
+  </style>
+</defs>
+<rect width="1080" height="660" fill="#131914"/>
+<text class="heading" x="70" y="50">LONGITUDINAL SECTION</text>
+<text class="sub" x="950" y="50" text-anchor="end">Bow left</text>
+<path class="hull" d="M96 230 111 203 265 132 369 114 770 114 808 97 932 97 974 130 974 287 942 322 151 322 96 284Z"/>
+<path fill="#3e5758" stroke="#78918e" stroke-width="2" d="M112 203 265 132 369 114 360 140 264 153 153 205Z"/>
+<path class="deck" d="M120 229H737 M780 229H951 M672 177H737 M780 177H822 M671 277H737 M780 277H822"/>
+<path class="access" d="M746 167V288M771 167V288 M746 178H771 M746 190H771 M746 202H771 M746 214H771 M746 226H771 M746 238H771 M746 250H771 M746 262H771 M746 274H771 M746 286H771"/>
+<g transform="translate(0 9)"><circle class="pod" cx="695" cy="136" r="31"/><path class="guide" d="M689 149V157H707 M700 150V126H709"/></g>
+<g transform="translate(0 -13)"><circle class="pod" cx="696" cy="303" r="31"/><path class="guide" d="M689 307V318H706 M700 308V285H710"/></g>
+<path fill="#918b71" stroke="#c7c2a6" stroke-width="2" d="M285 222h40v-9h-10l-4-30h-9l2 31h-19z"/>
+<path class="guide" d="M269 205h15l4-12h-18 M692 110V68H618 M695 322V351H607 M779 209H834"/>
+<text x="607" y="64" text-anchor="end">Roof gunner sphere</text>
+<text x="597" y="356" text-anchor="end">Belly gunner sphere</text>
+<text x="840" y="214">Through ladder</text>
+<text class="sub" x="405" y="254">Full main deck</text>
+<text class="heading" x="70" y="404">MAIN DECK PLAN</text>
+<path class="hull" d="M96 515 176 454 329 437 878 437 968 465 968 580 878 609 329 609 176 592 96 547Z"/>
+<path fill="#35524f" stroke="#859a89" stroke-width="2" d="M115 521 196 469 288 454 278 471 220 490 181 523 220 556 278 575 288 592 196 577Z"/>
+<path fill="#746f58" stroke="#bab49a" stroke-width="2" d="M290 508H327V538H290Z M262 513H283V533H262"/>
+<path class="guide" d="M302 544V565H361"/>
+<text x="369" y="571">Original pilot station</text>
+<path class="guide" d="M370 470H500 M566 470H900 M370 576H500 M566 576H900"/><circle class="pod" cx="533" cy="470" r="32"/>
+<circle class="pod" cx="533" cy="576" r="32"/>
+<path class="guide" d="M558 460H578 M558 585H578"/>
+<text x="589" y="465">Port gunner sphere</text>
+<text x="589" y="590">Starboard gunner sphere</text>
+<rect class="access" x="740" y="505" width="37" height="38" rx="4"/>
+<path class="access" d="M747 514H770M747 523H770M747 532H770"/>
+<path class="guide" d="M778 522H801"/>
+<text x="813" y="528">Ladder port</text>
+<path class="guide" d="M950 488V558 M938 488V558"/>
+</svg>
