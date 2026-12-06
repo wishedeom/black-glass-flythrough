@@ -11,13 +11,18 @@ a{color:#c5d9a3}h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin:0 0 .
 h2{margin:2.8rem 0 1rem}.intro{max-width:70ch;color:#c9cdbe}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:1rem}
 figure{margin:0;background:#1a2019;border:1px solid #333d31;border-radius:.65rem;overflow:hidden}
-img{width:100%;display:block;background:#0e120e}.grid img{aspect-ratio:1.6;object-fit:contain}
+img,video{width:100%;display:block;background:#0e120e}.grid img{aspect-ratio:1.6;object-fit:contain}
 figcaption{padding:.85rem 1rem}.credit{color:#afb7a7;font-size:.84rem}
 </style>
 </head>
 <body><main>
 <h1>Shuttle V2 ball gunner station</h1>
 <p class="intro">A rear-entry bulb inside the shuttle. The gunner floats in, straps into the centered swivel seat, and uses a helmet-fitting sight with an articulated joystick. The rear hatch seals before the bulb rotates with its assigned turret.</p>
+<h2 id="demos">Gunner sphere animation</h2>
+<div class="grid">
+<figure><video controls playsinline preload="metadata" src="gunner-sphere-crewed.mp4"></video><figcaption><strong>With the 06B gunner</strong><br>Board, swivel, engage the goggles and joystick, aim, then disengage and exit.</figcaption></figure>
+<figure><video controls playsinline preload="metadata" src="gunner-sphere-empty.mp4"></video><figcaption><strong>Without the gunner</strong><br>The same cycle with a clear view of the seat, sliding hatch, and control arms.</figcaption></figure>
+</div>
 <h2 id="concept">Half-inset gunner spheres</h2>
 <figure><a href="half-inset-gunner-spheres.png"><img src="half-inset-gunner-spheres.png" alt="Shuttle aisle with two glass gunner spheres recessed into the side walls, and a cutaway showing the midpoint of one sphere aligned with the cabin liner"></a>
 <figcaption>The cabin wall meets each sphere at its midpoint. The inward half projects into the aisle for boarding. The other half rotates in a recess behind the wall, inside the outer hull. A fixed collar supports the sphere at the wall.</figcaption></figure>
