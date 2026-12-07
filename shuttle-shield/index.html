@@ -9,10 +9,28 @@ main{width:min(1080px,calc(100% - 2rem));margin:3rem auto 5rem}
 h1{line-height:1.12}h2{margin-top:2.5rem}
 img,video{display:block;width:100%;border-radius:.35rem;background:#030607}
 a{color:#83dadc} figure{margin:1rem 0} figcaption{margin-top:.65rem}
+.hardware-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}
+.hardware-grid figure{margin:0;padding:.85rem;border:1px solid #294043;border-radius:.35rem;background:#10191b}
+.hardware-grid img{aspect-ratio:4/3;object-fit:contain}
+.credit{display:block;color:#aec2c2;font-size:.85rem;margin-top:.45rem}
 </style>
 <main>
 <h1>Olive Shuttle Shield</h1>
 <p>The shield is invisible between strikes. A hit lights up a small patch of the field, then a thin cyan ripple expands and fades. The CRT flashes the struck side.</p>
+<p><a href="#generator">Shield generator concepts and hardware references</a></p>
+<section id="generator" aria-labelledby="generator-heading">
+<h2 id="generator-heading">Cabin shield generator</h2>
+<p>The generator sits in an aft-bulkhead service bay. A slide-out cradle brings the field cartridge and its connectors within reach from the aisle.</p>
+<figure><a href="generator-installed.png"><img src="generator-installed.png" alt="Split-coil shield generator partly withdrawn from an open olive-drab shuttle bulkhead bay"></a><figcaption>The split-coil concept in the cabin, with a removable cartridge, protected copper windings, and a small cyan status light.</figcaption></figure>
+<h3>Housing options</h3>
+<figure><a href="generator-concepts.png"><img src="generator-concepts.png" loading="lazy" alt="Three generator concepts shown side by side: drawer stack, split coil, and twin canister"></a><figcaption>The drawer stack uses two pull-out modules. The split coil puts the winding and ceramic supports in view. The twin canister mounts two cylindrical units on one tray.</figcaption></figure>
+<h3>Hardware references</h3>
+<div class="hardware-grid">
+<figure><a href="ref-apollo-fuel-cell.jpg"><img src="ref-apollo-fuel-cell.jpg" loading="lazy" alt="Apollo fuel cell with exposed plumbing and a compact metal frame"></a><figcaption><strong>Apollo fuel cell</strong><br>Compact equipment packaging and accessible fittings.<small class="credit">jurvetson · <a href="https://commons.wikimedia.org/wiki/File:Apollo_Fuel_Cell_Number_1_(6278224744).jpg">Source photo</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption></figure>
+<figure><a href="ref-lhc-magnet-sections.jpg"><img src="ref-lhc-magnet-sections.jpg" loading="lazy" alt="Cutaway sections of LHC dipole and quadrupole magnets revealing their coils and inner structure"></a><figcaption><strong>LHC magnet cross-sections</strong><br>Layered coil housings, exposed windings, and a central aperture.<small class="credit">Ajheindel · <a href="https://commons.wikimedia.org/wiki/File:LHC_magnet_types.jpg">Source photo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption></figure>
+<figure><a href="ref-apollo-distribution.jpg"><img src="ref-apollo-distribution.jpg" loading="lazy" alt="Apollo command and service module electrical power distribution hardware"></a><figcaption><strong>Apollo electrical distribution assembly</strong><br>Grouped connectors and routing on a spacecraft service panel.<small class="credit">jurvetson · <a href="https://commons.wikimedia.org/wiki/File:Apollo_CSM_Electrical_Power_Distribution_Assembly_(53838790582).jpg">Source photo</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption></figure>
+</div>
+</section>
 <h2>Godot demo</h2>
 <video controls playsinline preload="metadata" src="shield-demo.mp4"></video>
 <h2>Shield impact concept</h2>
