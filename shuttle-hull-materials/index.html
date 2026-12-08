@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shuttle Mk 2 hull materials</title>
+  <style>
+    :root { color-scheme: dark; background: #121714; color: #eceee8; font: 17px/1.55 system-ui, sans-serif; }
+    body { margin: auto; max-width: 1100px; padding: clamp(20px,5vw,64px); }
+    h1 { font-size: clamp(2.4rem,7vw,4.6rem); line-height: 1; margin: 0 0 0.4em; letter-spacing: -.045em; }
+    h2 { margin: 2.2rem 0 .65rem; font-size: 1.45rem; }
+    p { max-width: 72ch; }
+    header { margin-bottom: 1.6rem; }
+    .project { color: #aeb99b; margin: 0 0 .8rem; }
+    a { color: #cbd9a2; }
+    img, video { display: block; width: 100%; border-radius: 5px; }
+    figure { margin: 0; }
+    figcaption { margin-top: .45rem; color: #b9c2b7; font-size: .9rem; }
+    .references { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,225px),1fr)); gap: 1rem; }
+    .references img { height: 165px; object-fit: cover; background: #232923; }
+    .references a { display: block; }
+    dl { display: grid; grid-template-columns: minmax(8rem,22%) 1fr; margin: 0; }
+    dt, dd { padding: .75rem 0; margin: 0; border-top: 1px solid #343c32; }
+    dt { font-weight: 650; color: #cbd9a2; padding-right: 1rem; }
+    @media (max-width: 520px) {
+      dl { display: block; }
+      dt { padding-bottom: 0; }
+      dd { border: 0; padding-top: .2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="project">Coop Space War Game · Shuttle Mk 2</p>
+    <h1>Hull materials</h1>
+    <p>The olive skin is a set of replaceable debris bumpers. A separate welded aluminum pressure vessel sits behind them. A darker abrasion coating protects the lower panels, and pale thermal surfaces distinguish the aft radiator louvers from the rest of the hull.</p>
+  </header>
+
+  <figure>
+    <img src="hull-material-concept.png" width="1672" height="941" alt="Olive Mk 2 shuttle with five finish swatches and an exploded bumper, liner and pressure-shell stack">
+    <figcaption>Concept art showing the visible finishes and a cutaway of the proposed hull stack.</figcaption>
+  </figure>
+
+  <h2>Material assignments</h2>
+  <dl>
+    <dt>Upper panels and flanks</dt><dd>Formed aluminum debris bumpers with satin olive paint. Darker replacement batches, exposed primer at panel edges, and an off-white identification stripe retain the ship’s visual break-up.</dd>
+    <dt>Lower panels</dt><dd>Charcoal ceramic-coated aluminum. The rougher surface distinguishes the abrasion-prone belly and lower nose from the satin olive bumpers.</dd>
+    <dt>Pressure hull and liner</dt><dd>Welded 2219-series aluminum behind a standoff gap. Ceramic cloth and aramid sit between the outer bumper and pressure shell. These hidden layers are shown in the concept cutaway.</dd>
+    <dt>Aft radiators</dt><dd>Aluminum louver faces with a pale matte silicate thermal-control coating. Dark cavities emphasize the louver geometry.</dd>
+    <dt>Canopy and joints</dt><dd>Fused-silica outer glazing over an acrylic pressure pane, with an amber tint, satin titanium collars, and dark graphite-filled elastomer seals.</dd>
+    <dt>Fasteners</dt><dd>Exposed nickel-alloy fastener heads, with a tighter highlight than the painted panels around them.</dd>
+  </dl>
+
+  <h2>Spacecraft references</h2>
+  <div class="references">
+    <figure>
+      <a href="https://www.nasa.gov/missions/artemis/orion/orion-ingenuity-improves-manufacturing-while-reducing-mass/"><img loading="lazy" src="ref-orion-weld.jpg" alt="Orion aluminum pressure vessel during fabrication"></a>
+      <figcaption>Orion pressure-vessel fabrication, NASA. <a href="https://ntrs.nasa.gov/citations/20220006243">2219 aluminum bulkhead study</a></figcaption>
+    </figure>
+    <figure>
+      <a href="https://hvit.jsc.nasa.gov/shield-development/"><img loading="lazy" src="ref-stuffed-whipple.png" alt="Test assembly showing spaced panels in a stuffed Whipple shield"></a>
+      <figcaption>Stuffed Whipple bumper and fabric layers, NASA Johnson Space Center.</figcaption>
+    </figure>
+    <figure>
+      <a href="https://www.nasa.gov/image-article/station-solar-arrays-radiator-panels/"><img loading="lazy" src="ref-iss-radiator.jpg" alt="ISS truss showing pale radiator panels near the solar arrays"></a>
+      <figcaption>ISS radiator panels, NASA. <a href="https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/">Thermal-control coatings</a></figcaption>
+    </figure>
+    <figure>
+      <a href="https://www.nasa.gov/missions/artemis/orion/orion-window-testing-brings-artemis-1-closer-into-view/"><img loading="lazy" src="ref-orion-window.jpg" alt="NASA Orion window testing reference"></a>
+      <figcaption>Orion flight-window tests and laminated pane stack, NASA/Cory Huston.</figcaption>
+    </figure>
+  </div>
+
+  <h2>Godot material pass</h2>
+  <p>The exterior uses shared baked base-color and tangent-space normal maps, with roughness, metalness, and window transparency carried as glTF material settings.</p>
+  <video controls playsinline preload="metadata" src="hull-materials-godot.mp4">Download the <a href="hull-materials-godot.mp4">Godot material flyaround</a>.</video>
+</body>
+</html>
