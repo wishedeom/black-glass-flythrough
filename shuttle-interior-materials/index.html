@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shuttle Mk 2 interior materials</title>
+  <style>
+    :root { color-scheme: dark; background: #121714; color: #eceee8; font: 17px/1.55 system-ui,sans-serif; }
+    body { margin: auto; max-width: 1100px; padding: clamp(20px,5vw,64px); }
+    h1 { font-size: clamp(2.4rem,7vw,4.6rem); line-height: 1; margin: .15em 0 .4em; letter-spacing: -.045em; }
+    h2 { margin: 2.25rem 0 .65rem; font-size: 1.45rem; }
+    header { margin-bottom: 1.6rem; }
+    p { max-width: 72ch; }
+    a, dt { color: #cbd9a2; }
+    img, video { display: block; width: 100%; border-radius: 5px; }
+    figure { margin: 0; }
+    figcaption { margin: .45rem 0 0; color: #b9c2b7; font-size: .9rem; }
+    .references { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,250px),1fr)); gap: 1rem; }
+    .references img { aspect-ratio: 3/2; object-fit: cover; }
+    dl { display: grid; grid-template-columns: minmax(8rem,22%) 1fr; margin: 0; }
+    dt, dd { padding: .75rem 0; margin: 0; border-top: 1px solid #343c32; }
+    dt { font-weight: 650; padding-right: 1rem; }
+    @media (max-width: 520px) {
+      dl { display: block; }
+      dt { padding-bottom: 0; }
+      dd { border: 0; padding-top: .2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../shuttle-hull-materials/">Shuttle Mk 2 hull materials</a>
+    <h1>Interior materials</h1>
+    <p>The crew cabin pairs matte service panels with textured contact surfaces. The four gunner balls use a dark navy laminate that lets the seat and headset read through the facets.</p>
+  </header>
+  <figure>
+    <img src="interior-material-concept.png" width="1672" height="941" alt="Shuttle cabin material concept with olive panels, dark blue gunner balls, an ochre ladder, and five finish swatches">
+    <figcaption>Concept art exploring the cabin lighting, laminate tint, and material transitions.</figcaption>
+  </figure>
+  <h2>Material assignments</h2>
+  <dl>
+    <dt>Cabin liner</dt><dd>Matte olive powder-coated aluminum for removable wall panels and bulkhead liners. Warm gray powder coat distinguishes equipment bezels and headset cartridges.</dd>
+    <dt>Decks</dt><dd>Aluminum honeycomb sandwich with a charcoal elastomer-grit wear surface on the main deck, cockpit floor, and upper and lower gunner landings.</dd>
+    <dt>Rails and frames</dt><dd>Dark brushed anodized aluminum for structural frames and seat hardware. Ochre-anodized aluminum identifies ladder rails and grab points.</dd>
+    <dt>Seat covers</dt><dd>Charcoal and warm gray aramid weave over energy-absorbing seat foam. Graphite-filled elastomer gives grips, seals, and headset pads a softer finish.</dd>
+    <dt>Gunner ball glazing</dt><dd>Dark navy-tinted polycarbonate laminate in fixed and sliding facets. The tint allows a view of the interior under cabin lighting.</dd>
+  </dl>
+  <h2>Spacecraft references</h2>
+  <div class="references">
+    <figure>
+      <a href="https://commons.wikimedia.org/wiki/File:Teamwork_installs_a_rack_in_Destiny.jpg"><img loading="lazy" src="ref-destiny-racks.jpg" alt="Astronauts positioning an equipment rack inside the Destiny module"></a>
+      <figcaption>Destiny equipment rack installation, NASA/JSC. <a href="https://www.nasa.gov/international-space-station/destiny-laboratory-module/">Destiny module overview</a></figcaption>
+    </figure>
+    <figure>
+      <a href="https://www.nasa.gov/image-article/interior-view-from-international-space-station-cupola/"><img loading="lazy" src="ref-cupola.jpg" alt="Window frames and controls at the ISS Cupola workstation"></a>
+      <figcaption>ISS Cupola workstation, NASA. Reference for dark bezels, frames, and instrument lighting.</figcaption>
+    </figure>
+    <figure>
+      <a href="https://www.nasa.gov/humans-in-space/life-encapsulated-inside-nasas-orion-for-artemis-ii-moon-mission/"><img loading="lazy" src="ref-orion-cabin.jpg" alt="Interior of the Orion crew module mockup"></a>
+      <figcaption>Orion crew cabin, NASA. <a href="https://www.nasa.gov/reference/crew-systems/">Crew seats and energy absorption</a></figcaption>
+    </figure>
+  </div>
+  <h2>Godot walkthrough</h2>
+  <p>The Blender finishes use tileable base-color and tangent-space normal maps with roughness, metalness, and glazing opacity exported through glTF.</p>
+  <video controls playsinline preload="metadata" src="interior-materials-godot.mp4">Download the <a href="interior-materials-godot.mp4">Godot materials walkthrough</a>.</video>
+</body>
+</html>
